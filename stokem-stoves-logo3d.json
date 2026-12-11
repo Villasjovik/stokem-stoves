@@ -1,0 +1,11 @@
+{
+  "svgPath": "stokem-stoves.svg",
+  "svgFilename": "stokem-stoves.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "exposure": 0.5,
+  "motion": "float-spin",
+  "useSvgColor": true,
+  "rotateSpeed": 0.3,
+  "source": "https://stokem-stoves.com/wp-content/uploads/Stokem-logo.png"
+}
